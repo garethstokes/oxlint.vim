@@ -1,0 +1,15 @@
+# Vim swap files
+*.swp
+*.swo
+*~
+
+# Neovim
+.nvim/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
